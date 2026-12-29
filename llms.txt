@@ -1,6 +1,6 @@
 # LLD Quick Revision
 
-> Interactive low-level design revision: 30 topics on OOP, SOLID, design patterns and Java, 50 design problems, 162 interview questions, flashcards and quizzes.
+> Interactive low-level design revision: 37 topics on OOP, SOLID, design patterns and Java, 50 design problems, 195 interview questions, flashcards and quizzes.
 
 - URL: https://priynshuchouhn.github.io/lld-quick-revision/
 - Author: Priyanshu Chouhan
@@ -11,6 +11,7 @@
 - [The LLD Interview Playbook](https://priynshuchouhn.github.io/lld-quick-revision/#playbook): What low-level design is, and a fixed order to follow for any problem.
 - [OOP: The Four Pillars](https://priynshuchouhn.github.io/lld-quick-revision/#oop): Hide data, show intent, share contracts, swap behaviour.
 - [Interfaces, Composition & Coupling](https://priynshuchouhn.github.io/lld-quick-revision/#relations): How types should lean on each other, and how little.
+- [Java Generics](https://priynshuchouhn.github.io/lld-quick-revision/#generics): One class for many types, checked by the compiler. Know extends, super and erasure.
 - [SOLID Principles](https://priynshuchouhn.github.io/lld-quick-revision/#solid): Five habits that keep code easy to change.
 - [Design Principles Beyond SOLID](https://priynshuchouhn.github.io/lld-quick-revision/#principles): DRY, KISS, YAGNI, and letting objects do their own work.
 - [UML You Will Actually Use](https://priynshuchouhn.github.io/lld-quick-revision/#uml): Three diagrams, six arrows, and how to draw them fast.
@@ -37,10 +38,17 @@
 - [Design: BookMyShow Seats](https://priynshuchouhn.github.io/lld-quick-revision/#seatbooking): Many people, one seat, and five minutes to pay.
 - [Design: Uber (Ride Booking)](https://priynshuchouhn.github.io/lld-quick-revision/#rides): Match one rider to one driver, and never move a trip backwards.
 - [Design: LRU Cache](https://priynshuchouhn.github.io/lld-quick-revision/#cache): O(1) get and put, with the least recently used item dropped.
+- [Design: Splitwise](https://priynshuchouhn.github.io/lld-quick-revision/#splitwise): Split a bill in several ways, keep balances, settle with few payments.
+- [Design: Rate Limiter](https://priynshuchouhn.github.io/lld-quick-revision/#ratelimiter): Token bucket and sliding window behind one interface, safe for many threads.
+- [Design: Vending Machine](https://priynshuchouhn.github.io/lld-quick-revision/#vending): The State pattern, plus giving change that is always possible.
+- [Design: Snake and Ladder](https://priynshuchouhn.github.io/lld-quick-revision/#snakes): A small game that shows clean modelling and code you can test without luck.
+- [Design: Logging Framework](https://priynshuchouhn.github.io/lld-quick-revision/#logger): Levels, several outputs, own formats, and a background writer that never blocks the app.
+- [Design: Notification System](https://priynshuchouhn.github.io/lld-quick-revision/#notifications): Many channels, user choices, retries, and one failure that does not stop the rest.
 - [Design: RBAC](https://priynshuchouhn.github.io/lld-quick-revision/#rbac): Users have roles, roles have permissions, and one place decides.
 
 ## Related pages
 
+- [Java Quick Revision](https://priynshuchouhn.github.io/java-quick-revision/): Java interview revision guide with collections, streams, multithreading, JVM, flashcards and a quiz.
 - [HLD Quick Revision](https://priynshuchouhn.github.io/hld-quick-revision/): System design revision guide with design problems, interview questions, flashcards and a quiz.
 - [Spring Boot Quick Revision](https://priynshuchouhn.github.io/spring-boot-quick-revision/): Spring Boot revision guide with annotations, interview questions, flashcards and a quiz.
 - [DSA Pattern Sheet](https://priynshuchouhn.github.io/dsa-sheet/): LeetCode questions grouped by data structure and pattern, with LeetCode sync.
